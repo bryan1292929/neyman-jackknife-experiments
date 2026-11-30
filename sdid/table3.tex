@@ -1,0 +1,16 @@
+\begin{tabular}{l*{10}{c}}
+\toprule
+ & \multicolumn{2}{c}{$\gamma = 0$} & \multicolumn{2}{c}{$\gamma = 0.25$} & \multicolumn{2}{c}{$\gamma = 0.5$} & \multicolumn{2}{c}{$\gamma = 0.75$} & \multicolumn{2}{c}{$\gamma = 1$} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9}\cmidrule(lr){10-11}
+ & Ratio & Cov. & Ratio & Cov. & Ratio & Cov. & Ratio & Cov. & Ratio & Cov. \\
+\midrule
+SDID & & & & & & & & & & \\
+\quad jackknife & 0.72 & 0.897 & 0.80 & 0.917 & 0.94 & 0.936 & 1.02 & 0.945 & 1.07 & 0.949 \\
+\quad bootstrap & 0.75 & 0.901 & 0.82 & 0.917 & 0.93 & 0.935 & 1.00 & 0.942 & 1.04 & 0.944 \\
+\addlinespace[3pt]Neyman Jackknife & & & & & & & & & & \\
+\quad $s_0 = 1$ & 1.70 & 0.987 & 1.78 & 0.988 & 1.91 & 0.990 & 1.98 & 0.990 & 2.02 & 0.991 \\
+\quad $s_0 = 2$ & 1.71 & 0.986 & 1.71 & 0.987 & 1.66 & 0.985 & 1.63 & 0.984 & 1.60 & 0.982 \\
+\addlinespace[3pt]
+$\mathrm{sd}(\hat\tau)$ & \multicolumn{2}{c}{0.185} & \multicolumn{2}{c}{0.201} & \multicolumn{2}{c}{0.254} & \multicolumn{2}{c}{0.326} & \multicolumn{2}{c}{0.407} \\
+\bottomrule
+\end{tabular}

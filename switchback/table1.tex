@@ -1,0 +1,20 @@
+\begin{tabular}{l*{10}{c}}
+\toprule
+ & \multicolumn{2}{c}{$c = -1$} & \multicolumn{2}{c}{$c = -0.5$} & \multicolumn{2}{c}{$c = 0$} & \multicolumn{2}{c}{$c = 0.5$} & \multicolumn{2}{c}{$c = 1$} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9}\cmidrule(lr){10-11}
+ & Ratio & Cov. & Ratio & Cov. & Ratio & Cov. & Ratio & Cov. & Ratio & Cov. \\
+\midrule
+\multicolumn{11}{l}{Variance bounds} \\
+\quad Young's inequality & 9.06 & 1.000 & 4.38 & 1.000 & 2.70 & 0.998 & 1.96 & 0.993 & 1.59 & 0.984 \\
+\quad Optimized PSD bound & 5.90 & 1.000 & 2.78 & 0.998 & 1.72 & 0.986 & 1.27 & 0.968 & 1.04 & 0.948 \\
+\quad Spectral norm & 13.19 & 1.000 & 6.44 & 1.000 & 3.99 & 1.000 & 2.89 & 0.999 & 2.35 & 0.997 \\
+\quad Cauchy--Schwarz & 6.19 & 1.000 & 2.89 & 0.998 & 1.79 & 0.988 & 1.32 & 0.971 & 1.09 & 0.953 \\
+\addlinespace[3pt]\multicolumn{11}{l}{Dependency graph HAC} \\
+\quad Without PSD correction & 5.38 & 1.000 & 2.52 & 0.996 & 1.56 & 0.980 & 1.15 & 0.958 & 0.95 & 0.936 \\
+\quad With PSD correction & 6.28 & 1.000 & 2.97 & 0.998 & 1.84 & 0.989 & 1.35 & 0.973 & 1.11 & 0.955 \\
+\addlinespace[3pt]Block Jackknife (time unit) & 5.23 & 1.000 & 2.62 & 0.997 & 1.62 & 0.983 & 1.16 & 0.960 & 0.96 & 0.938 \\
+\addlinespace[3pt]Neyman Jackknife & 5.02 & 1.000 & 2.59 & 0.996 & 1.77 & 0.985 & 1.37 & 0.970 & 1.14 & 0.951 \\
+\addlinespace[3pt]
+$\mathrm{sd}(\hat\tau)$ & \multicolumn{2}{c}{0.042} & \multicolumn{2}{c}{0.058} & \multicolumn{2}{c}{0.073} & \multicolumn{2}{c}{0.087} & \multicolumn{2}{c}{0.099} \\
+\bottomrule
+\end{tabular}
